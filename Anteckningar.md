@@ -1,4 +1,4 @@
-# Mötes anteckningar
+# Mötesanteckningar
 
 ## Om Medea
 
