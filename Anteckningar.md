@@ -21,3 +21,18 @@
 * Jobba med alla tre skärmarna
 * Eventen på skärm
 * Handkontroller för interaktion (?)
+
+## Konceptpresentationsanteckningar
+
+Ljud / sladdar - löses med bluetooth/wifi högtalare
+
+**Fråga** Vart/hur får de pengar? Ansökning
+
+
+### Fokusera på koncept 3
+
+* Blanda in Richard som är informatör
+  * Hur vissa info på ineraktivt sätt?
+  * Hur kan/vill Richard skrädarsy information?
+* ställa sig på ställe - reagera
+
