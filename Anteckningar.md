@@ -34,5 +34,5 @@ Ljud / sladdar - löses med bluetooth/wifi högtalare
 * Blanda in Richard som är informatör
   * Hur vissa info på ineraktivt sätt?
   * Hur kan/vill Richard skrädarsy information?
-* ställa sig på ställe - reagera
+* ställa sig på ruta - reagera på skärmen
 
