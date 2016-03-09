@@ -12,6 +12,16 @@
 
 Source: https://en.wikipedia.org/wiki/Malm%C3%B6_University#Medea
 
+> Medea
+MEDEA is a center for new media at Malmö University in Sweden, doing research, projects, experiments and events, designing and using collaborative media. We explore and shape new collaborative media practices, new business models, social and cultural innovation. Our work is built on co-production, where academic researchers work together with actors outside university: companies, organizations, institutions and individuals.
+>
+> Vi är riktigt bra på:
+> - Collaborative media
+> - Living labs
+> - Social innovation.
+
+Source: http://www.mediaevolution.se/organisation/medea
+
 
 ## Medeas mål med skärmarna
 
