@@ -29,3 +29,4 @@ Source: http://www.mediaevolution.se/organisation/medea
 * http://www.mediaevolution.se/organisation/medea
 * https://www.linkedin.com/company/medea-collaborative-media-initiative
 * http://sgroup.be/sites/default/files/karin-johansson-mex-ga2012.pdf
+* https://www.flickr.com/photos/medeamalmo/
