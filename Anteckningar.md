@@ -2,8 +2,6 @@
 
 ## Om Medea
 
-...
-
 * Forskning, K3, lab
 * Outreach
 * Nätverka
@@ -23,6 +21,3 @@
 * Jobba med alla tre skärmarna
 * Eventen på skärm
 * Handkontroller för interaktion (?)
-
-
-...
