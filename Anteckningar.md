@@ -2,6 +2,8 @@
 
 ## Om Medea
 
+![Medea logo](https://github.com/idahammer/grupp1---programmering-2---projekt/raw/master/wiki/medea_rgb.jpg)
+
 * Forskning, K3, lab
 * Outreach
 * Nätverka
