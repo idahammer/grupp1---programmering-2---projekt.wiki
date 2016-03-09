@@ -21,3 +21,11 @@ MEDEA is a center for new media at Malmö University in Sweden, doing research, 
 > - Social innovation.
 
 Source: http://www.mediaevolution.se/organisation/medea
+
+## Länkar
+* http://medea.mah.se/
+* https://twitter.com/medeamalmo?lang=en
+* https://en.wikipedia.org/wiki/Malm%C3%B6_University#Medea
+* http://www.mediaevolution.se/organisation/medea
+* https://www.linkedin.com/company/medea-collaborative-media-initiative
+* http://sgroup.be/sites/default/files/karin-johansson-mex-ga2012.pdf
