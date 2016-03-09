@@ -1,4 +1,8 @@
-Welcome to the grupp1---programmering-2---projekt wiki!
+# Welcome to the Grupp1's wiki!
+
+## Uppgift
+
+Skapa intresse kring Medea och dess event med hjälp av skärmarna utanför Medeas lokal.
 
 
 ### Länkar
