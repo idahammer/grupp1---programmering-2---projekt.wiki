@@ -17,3 +17,10 @@ Vad ska göras idag?
 - Linn : Mailat Richard och väntar på svar om han har bilder som han vill visa upp, och rutorna på golvet (har tagit med material).
 - Johanna : Jobbar på layout på skräm nummer 3 och 2
 - Daniel : Animation på skärmarna! Går det att fixa?
+
+### 2016-03-16
+Vad gör vi idag? 
+Sista putsandet inför daten med k3larra, mycket strul men det går fint, mycket commits. VI ÄR PÅ TOPP. 
+Alla skärmar funkar med bilder och i skrivande stund ska endast klicken mellan bilderna som är kvar att fixa vilket Daniel jobbar på. 
+Linn har problem med bildspel men det ska fixas i eftermiddag och nästa vecka - vi alla ska hjälpas åt med det! 
+Nästa vecka ska även bättre rutor på golvet fixas och finlir på interfacesen. Final putsning liksom. 
