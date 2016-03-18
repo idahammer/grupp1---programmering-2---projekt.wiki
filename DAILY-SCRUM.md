@@ -24,3 +24,5 @@ Sista putsandet inför daten med k3larra, mycket strul men det går fint, mycket
 Alla skärmar funkar med bilder och i skrivande stund ska endast klicken mellan bilderna som är kvar att fixa vilket Daniel jobbar på. 
 Linn har problem med bildspel men det ska fixas i eftermiddag och nästa vecka - vi alla ska hjälpas åt med det! 
 Nästa vecka ska även bättre rutor på golvet fixas och finlir på interfacesen. Final putsning liksom. 
+
+Efter redovisningen klockan 10 imorse upptäckte vi även att storleken på bilderna inte fungerade och idag (eftermiddag) kommer vi att prioritera att få dom rätt. 
