@@ -32,3 +32,10 @@ Efter redovisningen klockan 10 imorse upptäckte vi även att storleken på bild
 - Fylla på Sprint Backlog
 - Göra grejerna som står i Sprint Backlog
 - Testa allting
+
+Fortsättning.. Avslutande wiki!!
+
+What have we done?
+Fått upp allt på skärmarna så att det fungerare korrekt. Animerade pilen ser bra ut, det går att byta via firebase samt bildspelet fungerar, fixat till i eclipse och putsat till finishen på bilderna som skall visas. 
+
+Tack för oss! :D 
