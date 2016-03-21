@@ -26,3 +26,5 @@ Linn har problem med bildspel men det ska fixas i eftermiddag och nästa vecka -
 Nästa vecka ska även bättre rutor på golvet fixas och finlir på interfacesen. Final putsning liksom. 
 
 Efter redovisningen klockan 10 imorse upptäckte vi även att storleken på bilderna inte fungerade och idag (eftermiddag) kommer vi att prioritera att få dom rätt. 
+
+### 2016-02-21
